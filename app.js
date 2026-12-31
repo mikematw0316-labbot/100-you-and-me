@@ -1,7 +1,7 @@
 (() => {
   'use strict';
   // Put the public listing here once the app is available.
-  const storeURL = '';
+  const storeURL = 'https://apps.apple.com/app/id6853117946';
   const $ = selector => document.querySelector(selector);
   const all = selector => Array.from(document.querySelectorAll(selector));
   const motion = matchMedia('(prefers-reduced-motion: reduce)');
